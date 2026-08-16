@@ -5,6 +5,10 @@
 
 **[Install Tabyss from Microsoft Edge Add-ons →](https://microsoftedge.microsoft.com/addons/detail/tabyss-%E2%80%94-know-your-scroll/bcnealjpndcccogjpceoaokeahmfdkha)**
 
+📝 **[How this was built: the product work behind Tabyss →](https://utkaxh.medium.com/what-a-product-manager-actually-does-before-the-first-line-of-code-476263801f20)**
+The charter, the jobs to be done, the North Star metric, the twenty nine decision
+records, and the six finished features cut before release.
+
 **A privacy-first browser extension for understanding your time, running a simple
 session when it helps, and saving pages for later.** Browsing insights, optional
 sessions, Saved pages,
@@ -158,6 +162,11 @@ one-click deletion. See [PRIVACY.md](PRIVACY.md).
 | [QA_CHECKLIST.md](QA_CHECKLIST.md) | Release test pass |
 | [STORE_LISTING.md](STORE_LISTING.md) / [EDGE_SUBMISSION.md](EDGE_SUBMISSION.md) | Store submission kits |
 | [PRIVACY.md](PRIVACY.md) | Privacy policy |
+| [docs/v2/](docs/v2/) | The full V2 document set: charter, positioning, users and jobs, competitive map, feature catalog, UX, analytics and North Star, system design, security, delivery, research, checklist, backlog, design system |
+| [docs/v2/decisions/](docs/v2/decisions/) | 29 architecture decision records, one page each |
+
+The write-up of that process is on Medium:
+**[What a product manager actually does before the first line of code](https://utkaxh.medium.com/what-a-product-manager-actually-does-before-the-first-line-of-code-476263801f20)**
 
 ## Stack
 
